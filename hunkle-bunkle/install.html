@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunkle Bunkle – Installing</title>
+<meta name="description" content="How to install the Hunkle Bunkle beta on Meta Quest 3, Windows, PC VR and Mac.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="top"><a class="brand" href="index.html">Hunkle Bunkle</a><a href="players_guide.html">Player's guide</a><a href="install.html">Installing</a><a href="how_ai.html">How AI was used</a></nav>
+<main>
+<section>
+<h1>Installing the beta</h1>
+<p>The beta is on itch.io by invitation. Download the build for your device from the game's page, or install it with the <a href="https://itch.io/app">itch app</a>, which also keeps it up to date (Windows and Mac).</p>
+</section>
+
+<section id="quest">
+<h2>Meta Quest 3 (standalone)</h2>
+<p>The game isn't in the Meta store, so it's installed from a computer ("sideloaded"). You do this once per update.</p>
+<ol>
+<li>Turn on <b>developer mode</b> for the headset: in the Meta Horizon app on your phone, go to Devices &gt; your headset &gt; Headset settings &gt; Developer mode. (Meta asks you to register as a developer the first time; it's free.)</li>
+<li>Install <a href="https://sidequestvr.com/setup-howto">SideQuest</a> on your computer and connect the headset with a USB-C cable. In the headset, allow USB debugging when asked.</li>
+<li>Unzip the Quest download. It holds <code>HunkleBunkle-arm64.apk</code> and <code>main.1.com.hunklebunkle.game.obb</code>.</li>
+<li>In SideQuest, drag the <b>.apk</b> onto the window (or use "Install APK file from folder") and wait for it to finish.</li>
+<li>Copy the <b>.obb</b> into the headset folder <code>Android/obb/com.hunklebunkle.game/</code> (SideQuest's file manager, or Windows Explorer with the headset plugged in; make the folder if it isn't there). The game won't start without it.</li>
+<li>In the headset, open the app library, choose <b>Unknown sources</b>, and start Hunkle Bunkle.</li>
+</ol>
+<div class="note">Updating keeps your saves. If you know <code>adb</code>, the zip also holds <code>Install_HunkleBunkle-arm64.bat</code>, which does steps 4 and 5, but it removes the installed game first, saves included.</div>
+</section>
+
+<section id="pc">
+<h2>Windows (flat screen)</h2>
+<ol>
+<li>Unzip the Windows download anywhere (it needs about 5 GB).</li>
+<li>Run <code>HunkleBunkle.exe</code>. Windows may warn about an unrecognized app: choose More info &gt; Run anyway.</li>
+</ol>
+<p>Plays with a keyboard and mouse or an Xbox-style gamepad. Graphics quality is in Pause &gt; Options. Needs 64-bit Windows 10 or 11 and a DirectX 12 graphics card.</p>
+</section>
+
+<section id="pcvr">
+<h2>PC VR (Quest over Link or Air Link)</h2>
+<p>The Windows download plays in VR too.</p>
+<ol>
+<li>Install the Meta Quest Link app on the PC. In it, set Settings &gt; General &gt; OpenXR Runtime to Meta Quest Link.</li>
+<li>Put on the headset and start Link or Air Link (Quick Settings &gt; Quest Link).</li>
+<li>Run <code>Play_VR.bat</code> from the game folder. (The itch app offers "Play in VR" as a second launch option.)</li>
+</ol>
+<p>Other OpenXR headsets may work but haven't been tried.</p>
+</section>
+
+<section id="mac">
+<h2>Mac</h2>
+<ol>
+<li>Unzip the Mac download and move <code>HunkleBunkle.app</code> to Applications.</li>
+<li>The app isn't notarized by Apple, so the first start is blocked. Open it once, then go to System Settings &gt; Privacy &amp; Security and choose <b>Open Anyway</b>.</li>
+</ol>
+<p>Needs a Mac with Apple silicon (M1 or later). Flat screen only; there's no VR on the Mac.</p>
+</section>
+
+<section>
+<h2>Something wrong?</h2>
+<p>Tell Uncle Doug what happened and where. On the Quest, a screenshot (hold the Meta button and press the trigger) helps.</p>
+</section>
+<footer>
+<p>A family project, made with Claude (Anthropic). Built in Unreal Engine 5. Art from Synty POLYGON and Sidekick packs and low-poly packs from Fab; music from the IDA Music Pack and Ovani; animations from Mixamo and Kimodo.</p>
+</footer>
+</main>
+</body>
+</html>

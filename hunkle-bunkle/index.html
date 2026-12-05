@@ -4,34 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hunkle Bunkle</title>
-<meta name="description" content="A 3D action-adventure about a family game night gone strange.">
-<style>
-  :root { --bg:#1b1430; --card:#271d43; --ink:#efe8ff; --soft:#b9aed6; --line:#3b2f60; --accent:#ffc94a; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:radial-gradient(circle at 50% -20%, #3a2a6b, var(--bg) 60%) fixed; color:var(--ink); font:17px/1.65 "Segoe UI", system-ui, -apple-system, sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:64px 22px 48px; }
-  h1 { margin:0 0 6px; font-size:2.8em; letter-spacing:1px; color:var(--accent); }
-  .tag { margin:0 0 28px; color:var(--soft); font-size:1.1em; }
-  section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px 26px; margin:0 0 20px; }
-  h2 { margin:0 0 10px; font-size:1.3em; color:var(--accent); }
-  p { margin:0 0 10px; }
-  footer { color:var(--soft); font-size:.88em; text-align:center; margin-top:28px; }
-  a { color:var(--accent); }
-</style>
+<meta name="description" content="A 3D action-adventure about a family game night gone strange. Meta Quest 3, PC, PC VR and Mac.">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<nav class="top"><a class="brand" href="index.html">Hunkle Bunkle</a><a href="players_guide.html">Player's guide</a><a href="install.html">Installing</a><a href="how_ai.html">How AI was used</a></nav>
+<header class="hero"><img src="images/banner.jpg" alt="A mini-golf course on floating islands"></header>
 <main>
-<h1>Hunkle Bunkle</h1>
-<p class="tag">A family game night gone strange.</p>
 <section>
-<p>Hunkle Bunkle is a 3D action-adventure about a family game night gone strange: Uncle Doug has vanished into the board, and the heroes jump into its worlds to find him, freeing each other one by one. Puzzles, fights and silly memories.</p>
-<p>Built in Unreal Engine 5 for Meta Quest 3 (VR) and PC.</p>
+<h1>A family game night gone strange</h1>
+<p><strong>Hunkle Bunkle</strong> is a 3D action-adventure about a family game night gone strange: Uncle Doug has vanished into the board, and the heroes jump into its worlds to find him, freeing each other one by one. Puzzles, fights and silly memories.</p>
+<p>The board is the hub: a walkable game board the size of a park, with a doorway to each world. Every hero's world is built from what they love, and the deeper worlds from the things the family did together. Each world hides a silver spoon; collect enough of them and the movie tickets, and the final space opens.</p>
 </section>
+
 <section>
-<h2>Play</h2>
-<p>A web playtest is coming soon.</p>
+<h2>Screenshots</h2>
+<div class="shots">
+<a href="images/organ_works.jpg"><img src="images/organ_works.jpg" alt="The doorway of an organ workshop" loading="lazy"></a>
+<a href="images/rhythm.jpg"><img src="images/rhythm.jpg" alt="A music club at night, sold out" loading="lazy"></a>
+<a href="images/board.jpg"><img src="images/board.jpg" alt="The game board hub, with its spaces and pieces" loading="lazy"></a>
+<a href="images/castle.jpg"><img src="images/castle.jpg" alt="A castle courtyard" loading="lazy"></a>
+<a href="images/mini_golf.jpg"><img src="images/mini_golf.jpg" alt="Mini golf on floating islands" loading="lazy"></a>
+<a href="images/roof.jpg"><img src="images/roof.jpg" alt="A rooftop garden at night with a card table" loading="lazy"></a>
+</div>
 </section>
-<footer>A private family project, not for sale.</footer>
+
+<section>
+<h2>Features</h2>
+<ul>
+<li>Twenty worlds: five heroes' worlds, eight memory worlds, six board-game worlds and the finale</li>
+<li>Puzzles to solve by hand, fights, and a party of heroes, each with their own power</li>
+<li>A third-person camera, or first person at the press of a key</li>
+<li>Made for VR first: plays seated or standing on Quest 3 and PC VR, and on a flat screen with a keyboard and mouse or a gamepad</li>
+<li>Every line is spoken</li>
+</ul>
+</section>
+
+<section>
+<h2>Guides</h2>
+<div class="cards">
+<a class="card" href="players_guide.html"><b>Player's guide</b><span>How it plays, the controls, saving.</span></a>
+<a class="card" href="install.html"><b>Installing</b><span>Quest 3, Windows, PC VR and Mac.</span></a>
+<a class="card" href="how_ai.html"><b>How AI was used</b><span>What was made with AI tools, and what wasn't.</span></a>
+</div>
+</section>
+
+<section>
+<h2>Getting the game</h2>
+<p>Hunkle Bunkle is a family project in private beta for Meta Quest 3, Windows, PC VR and Mac. It isn't for sale; the beta is by invitation only.</p>
+<p><a class="btn" href="https://i-talk-in-pictures.itch.io/hunkle-bunkle">Beta downloads on itch.io</a> <span class="muted">(invitation needed)</span></p>
+</section>
+<footer>
+<p>A family project, made with Claude (Anthropic). Built in Unreal Engine 5. Art from Synty POLYGON and Sidekick packs and low-poly packs from Fab; music from the IDA Music Pack and Ovani; animations from Mixamo and Kimodo.</p>
+</footer>
 </main>
 </body>
 </html>

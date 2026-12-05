@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunkle Bunkle – How AI was used</title>
+<meta name="description" content="Which parts of Hunkle Bunkle were made with AI tools, and which were not.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="top"><a class="brand" href="index.html">Hunkle Bunkle</a><a href="players_guide.html">Player's guide</a><a href="install.html">Installing</a><a href="how_ai.html">How AI was used</a></nav>
+<main>
+<section>
+<h1>How AI was used</h1>
+<p>Hunkle Bunkle was designed by one person, who made every decision about its story, its worlds and how it plays. AI tools wrote most of the code, laid out the levels from reviewed plans, and made the voices and some of the animation. The 3D models and music were made by human artists and bought or licensed for the game.</p>
+</section>
+
+<section>
+<h2>What the developer did</h2>
+<ul>
+<li>Wrote the story and the premise, and chose every world, many of them from real family memories.</li>
+<li>Designed the heroes and their powers, and set the rules the puzzles and fights follow.</li>
+<li>Reviewed each level's concept before it was built, and the screenshots after.</li>
+<li>Playtested on the headset, decided what to change, and approved every change.</li>
+<li>Recorded Uncle Doug's voice, and the family recorded theirs.</li>
+</ul>
+</section>
+
+<section>
+<h2>Code and levels</h2>
+<p>Most of the code was written by <strong>Claude</strong> (Anthropic), working in Claude Code under the developer's direction: the game logic, the puzzles, fights, VR hands and menus, the saving, the tests and the build tools.</p>
+<p>The levels are built by scripts Claude wrote, which place the art packs' pieces from a reviewed plan. Claude also ran automated playtests, walking a hero through each world in both flat and VR mode, to catch blocked paths and puzzles that couldn't be finished, and baked the lighting.</p>
+</section>
+
+<section>
+<h2>Voices</h2>
+<p>Every line is spoken. The lines were generated with <strong>Qwen3-TTS</strong>, a text-to-speech model running on the developer's own PC. The heroes' and Uncle Doug's voices are based on recordings the family made for the game; the other characters' voices were designed from a description and chosen by the developer. <strong>Whisper</strong> listened back to each take to catch mistakes.</p>
+</section>
+
+<section>
+<h2>Animation and faces</h2>
+<p>Some of the townsfolk's everyday motions were generated from text descriptions with <strong>Kimodo</strong>, a text-to-motion model. The heroes' moves come from Adobe Mixamo and the art packs. The talking faces follow the spoken lines automatically.</p>
+</section>
+
+<section>
+<h2>Writing</h2>
+<p>The developer wrote the premise and the family's jokes and catchphrases. Claude drafted much of the dialog from them, which the developer edited and approved. This website and its guides were written by Claude and reviewed by the developer.</p>
+</section>
+
+<section>
+<h2>Made without AI</h2>
+<ul>
+<li>3D models of the worlds, props and people: Synty POLYGON and Sidekick packs, plus low-poly packs from Fab.</li>
+<li>Music: the IDA Music Pack and Ovani.</li>
+<li>Most animations: Adobe Mixamo and the art packs.</li>
+<li>Screenshots: taken in the game.</li>
+</ul>
+</section>
+<footer>
+<p>A family project, made with Claude (Anthropic). Built in Unreal Engine 5. Art from Synty POLYGON and Sidekick packs and low-poly packs from Fab; music from the IDA Music Pack and Ovani; animations from Mixamo and Kimodo.</p>
+</footer>
+</main>
+</body>
+</html>
