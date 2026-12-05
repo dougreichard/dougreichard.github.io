@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rise of Kin – How AI was used</title>
+<meta name="description" content="Which parts of Rise of Kin were made with AI tools, and which were not.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="top"><a class="brand" href="index.html">Rise of Kin</a><a href="players_guide.html">Player's guide</a><a href="strategy_guide.html">Strategy guide</a><a href="online.html">Online play</a><a href="how_ai.html">How AI was used</a></nav>
+<main>
+<section>
+<h1>How AI was used</h1>
+<p>Rise of Kin was designed by one person, who made every decision about how it plays and looks. AI tools wrote most of the code and made some of the animation, voices and text. The 3D models, music and sound effects were made by human artists and bought or licensed for the game.</p>
+</section>
+
+<section>
+<h2>What the developer did</h2>
+<ul>
+<li>Designed the game: the rules, the four epochs, the counters, the maps and how each faction plays.</li>
+<li>Created the eight factions and their themes around the family.</li>
+<li>Chose and combined the art, and fitted the heroes' hats by hand.</li>
+<li>Playtested, decided what to change, and reviewed and approved every change.</li>
+</ul>
+</section>
+
+<section>
+<h2>Code</h2>
+<p>Most of the code was written by <strong>Claude</strong> (Anthropic), working in Claude Code under the developer's direction. That includes the game logic, the simulation, multiplayer, the user interface, the tests and the build tools. Claude also ran many computer-vs-computer matches to find balance problems and suggested fixes, which the developer accepted or turned down.</p>
+</section>
+
+<section>
+<h2>Animation</h2>
+<p>Many unit and hero motions, such as attacks, work, spell casting and deaths, were generated from text descriptions with <strong>Kimodo</strong>, a text-to-motion model, and then fitted onto the characters. Others come from Adobe Mixamo.</p>
+</section>
+
+<section>
+<h2>Voices</h2>
+<p>The heroes' spoken lines were generated with <strong>Qwen3-TTS</strong>, a text-to-speech model. Each hero's voice is based on recordings the family made for the game.</p>
+</section>
+
+<section>
+<h2>Writing</h2>
+<p>The guides, this website, the store page text and the in-game help were written by Claude and reviewed by the developer.</p>
+</section>
+
+<section>
+<h2>Made without AI</h2>
+<ul>
+<li>3D models of units, buildings and maps: Synty POLYGON packs.</li>
+<li>Animals: PROTOFACTOR packs, adapted to the game's colors.</li>
+<li>Music and sound effects: Ovani.</li>
+<li>Fonts: Inter and Oxanium.</li>
+<li>Icons: rendered from the game's own 3D models by a script, not drawn by an image generator.</li>
+</ul>
+</section>
+
+<section>
+<h2>A note on "AI players"</h2>
+<p>The computer opponents you play against are hand-written rules (when to gather, build, attack and ally, with a personality per faction). They are not an AI model and don't learn or change while you play.</p>
+</section>
+</main>
+</body>
+</html>
