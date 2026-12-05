@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rise of Kin – Hints &amp; Strategy Guide</title>
+<style>
+  :root { --ink:#1d2430; --soft:#5b6575; --line:#d9dee6; --bg:#f6f7f9; --card:#fff; --accent:#2f6fd0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 "Segoe UI", system-ui, -apple-system, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:linear-gradient(135deg,#3a2414,#6b4423); color:#fff; padding:40px 24px 32px; }
+  header h1 { margin:0 0 6px; font-size:2.3em; }
+  header p { margin:0; color:#ecd9c6; max-width:760px; }
+  .layout { display:grid; grid-template-columns:230px 1fr; gap:28px; max-width:1180px; margin:0 auto; padding:24px; }
+  nav { position:sticky; top:16px; align-self:start; font-size:.92em; }
+  nav a { display:block; color:var(--soft); text-decoration:none; padding:3px 0; }
+  nav a:hover { color:var(--accent); }
+  main { min-width:0; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:22px 26px; margin-bottom:22px; }
+  h2 { margin:0 0 12px; font-size:1.5em; border-bottom:2px solid var(--line); padding-bottom:6px; }
+  h3 { margin:18px 0 8px; font-size:1.12em; }
+  table { border-collapse:collapse; width:100%; margin:10px 0 14px; font-size:.94em; }
+  th, td { border-bottom:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:#eef1f5; }
+  kbd { font:600 .85em Consolas, monospace; background:#eef1f5; border:1px solid #c5ccd6; border-bottom-width:2px; border-radius:4px; padding:1px 6px; }
+  .tip { background:#eef6ee; border-left:4px solid #3c9a3c; padding:10px 14px; border-radius:6px; margin:12px 0; }
+  .warn { background:#fdecec; border-left:4px solid #c62828; padding:10px 14px; border-radius:6px; margin:12px 0; }
+  ol li, ul li { margin:4px 0; }
+  .fac { border-left:6px solid; padding:4px 0 4px 14px; margin:14px 0; }
+  .fac h3 { margin:0 0 4px; }
+  .muted { color:var(--soft); }
+  @media (max-width:820px) { .layout { grid-template-columns:1fr; } nav { position:static; } }
+</style>
+</head>
+<body>
+<nav style="position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:10px 24px;background:#0f141c;border-bottom:1px solid #2c3543;font:15px 'Segoe UI',system-ui,sans-serif"><a href="index.html" style="color:#fff0d2;font-weight:700;text-decoration:none;margin-right:12px">Rise of Kin</a><a href="players_guide.html" style="color:#e4dfd5;text-decoration:none">Player's guide</a><a href="strategy_guide.html" style="color:#e4dfd5;text-decoration:none">Strategy guide</a><a href="online.html" style="color:#e4dfd5;text-decoration:none">Online play</a></nav>
+<header>
+  <h1>Hints &amp; Strategy</h1>
+  <p>How to win at Rise of Kin: openings, the three big strategies, counters, and a game plan for every family. New to the game? Read the <a href="players_guide.html" style="color:#fff">Player's Guide</a> first.</p>
+</header>
+<div class="layout">
+<nav>
+  <a href="#golden">Golden rules</a>
+  <a href="#opening">The first ten minutes</a>
+  <a href="#styles">Boom, Rush, Turtle</a>
+  <a href="#army">Building an army</a>
+  <a href="#economy">Economy tricks</a>
+  <a href="#fighting">Fighting tips</a>
+  <a href="#water">Water and island maps</a>
+  <a href="#heroes">Using your hero</a>
+  <a href="#factions">Faction game plans</a>
+  <a href="#ai">Playing the computer</a>
+  <a href="#hidden">Little-known facts</a>
+  <a href="players_guide.html">← Player's Guide</a>
+</nav>
+<main>
+
+<section id="golden">
+  <h2>Golden rules</h2>
+  <ol>
+    <li><b>Never stop making workers</b> in the early game. More workers means more of everything.</li>
+    <li><b>No idle workers.</b> Press <kbd>.</kbd> to find them, or turn on <b>Auto-work</b> at your City center.</li>
+    <li><b>Build Houses early.</b> Being stuck at your population room wastes time.</li>
+    <li><b>Watch the gather cap.</b> When a resource number turns amber or red, more workers on it won't help. Build another City center, research Commerce, or move workers to something else.</li>
+    <li><b>Spend your bank.</b> Resources sitting in the bank don't fight, and when a city falls the enemy carries off 20% of them.</li>
+    <li><b>Know the counters</b> (Light beats Ranged, Ranged beats Heavy, Heavy beats Light). Read what an enemy unit is weak to by clicking it.</li>
+    <li><b>Keep advancing.</b> Each epoch makes all your units much stronger, and the opponent who falls behind usually loses.</li>
+  </ol>
+</section>
+
+<section id="opening">
+  <h2>The first ten minutes</h2>
+  <ol>
+    <li>Train workers non-stop from the City center. Put the first ones on Food and Wood.</li>
+    <li>Build a House, then Farms beside the City center (up to 5, two workers each). Hunt the two wild animals near your start for a quick 150 Food.</li>
+    <li>Build a Lumber camp at the nearest forest and a Mine camp at your Metal and Gold mountains.</li>
+    <li><b>Grab ruins early.</b> They give resources, a free soldier, a map peek or a cheaper tech, but only until you leave the Founding epoch.</li>
+    <li>Build a Barracks and a few soldiers to guard against an early raid. Put up a Tower if you expect a rush.</li>
+    <li>Build a Library, research two techs, and <b>advance to Rise</b> (400 Food + 200 Gold).</li>
+    <li>Plan your second City center as soon as you can. It raises your gather cap by half and pays taxes.</li>
+  </ol>
+  <div class="tip">Two techs are needed to advance, so pick ones you want anyway: a gathering tech for your biggest resource, or a Military tech for more population room.</div>
+</section>
+
+<section id="styles">
+  <h2>Boom, Rush and Turtle</h2>
+  <p>Like Rise of Nations and Empire Earth, the game has three classic plans, and each one beats another:</p>
+  <table>
+    <tr><th>Plan</th><th>What you do</th><th>Beats</th><th>Loses to</th></tr>
+    <tr><td><b>Rush</b></td><td>A few workers, then soldiers early (around minute 6) and attack in waves</td><td>a greedy Boom that skipped defense</td><td>a Turtle's towers and walls of Heavy units</td></tr>
+    <tr><td><b>Turtle</b></td><td>Towers, a Fort and a strong army at home; attack late with a big push</td><td>a Rush that runs into the towers</td><td>a Boom that out-grows it</td></tr>
+    <tr><td><b>Boom</b></td><td>Lots of workers, early second city, fast epochs; fight later with a huge, better army</td><td>a Turtle that sits still</td><td>a Rush that hits before the economy pays off</td></tr>
+  </table>
+  <p>In the computer's games, Boom has been the strongest plan overall. It won about 6 games in 10 against each of the others, so a Rush has to hurt a Boom early or it falls behind.</p>
+  <h3>How to rush well</h3>
+  <ul>
+    <li>Mix Light and Ranged units; Light ones also chase down workers and Siege.</li>
+    <li>Bring a <b>Supply wagon</b> (Barracks, after the Tactics tech): it stops attrition in enemy land.</li>
+    <li>Hit Farms and workers, not Towers. If the enemy rings the bell, back off and raid somewhere else.</li>
+    <li>A captured City center is yours. Land soldiers capture, while siege and bombers destroy.</li>
+  </ul>
+  <h3>How to boom well</h3>
+  <ul>
+    <li>Second City center early; then a third and fourth as epochs allow (2, 3, 4, 5).</li>
+    <li>Research Commerce techs to lift the gather cap, and Civic techs for taxes.</li>
+    <li>Keep a Tower or two and a few soldiers so a rush can't walk in.</li>
+  </ul>
+  <h3>How to turtle well</h3>
+  <ul>
+    <li>Towers near your cities, a Fort at the edge (it heals after Bureaucracy), Heavy and Ranged units at home.</li>
+    <li>Your land causes attrition, so fight inside your borders where the enemy slowly wears down.</li>
+    <li>Don't sit still forever: a Boom will out-grow you. Push out once you are a full epoch ahead.</li>
+  </ul>
+</section>
+
+<section id="army">
+  <h2>Building an army</h2>
+  <table>
+    <tr><th>If the enemy has lots of…</th><th>Build</th></tr>
+    <tr><td>Light (fast swords)</td><td>Heavy</td></tr>
+    <tr><td>Heavy (armored)</td><td>Ranged</td></tr>
+    <tr><td>Ranged (archers, gunners)</td><td>Light</td></tr>
+    <tr><td>Siege</td><td>Light, to run in and smash it</td></tr>
+    <tr><td>Fighters or Bombers</td><td>Anti-air and your own Fighters. Ranged units only do half damage to aircraft, and swords can't hit them at all.</td></tr>
+    <tr><td>Warships</td><td>Bombers, or your own Warships</td></tr>
+    <tr><td>Towers and Forts</td><td>Siege (triple damage to buildings) with an escort</td></tr>
+  </table>
+  <ul>
+    <li><b>Mix your army.</b> A blob of one unit type gets countered. Heavy in front, Ranged behind, Light on the sides works well.</li>
+    <li><b>Formations:</b> hold the order button and drag to set a front line. Left-click while holding to switch Line, Block or Column.</li>
+    <li><b>Air:</b> Fighters carry 6 shots and Bombers one run, then they fly home to rearm. Keep an Airfield near the front.</li>
+    <li><b>Signature units</b> (2 at most, from Dominion) are huge. Use them where the fight matters and protect them from their counters.</li>
+  </ul>
+</section>
+
+<section id="economy">
+  <h2>Economy tricks</h2>
+  <ul>
+    <li><b>The gather cap is per resource.</b> Spread workers across all four instead of piling onto one.</li>
+    <li><b>More cities, more cap:</b> each City center past the first adds 50% to the cap, and pays 6 Gold every 20 seconds in taxes.</li>
+    <li><b>Trade</b> (Barter tech): send Merchants on long routes between your Market and a far City center or Market. Trade with an ally pays both of you.</li>
+    <li><b>Market:</b> sell what you have too much of. Prices drop as you sell and recover over time, so trade a little at a time.</li>
+    <li><b>Fish:</b> every start has a fish school. Three Fishing boats on it is free Food (it refills).</li>
+    <li><b>Power sites</b> (Dominion) are needed for Signature units and the last wonders, so claim one early and guard it.</li>
+    <li><b>Monster camps</b> pay 100 Gold to whoever clears them. A small group of soldiers with your hero can do it.</li>
+    <li><b>Repairing</b> costs half the building's price for full health, which is much cheaper than rebuilding.</li>
+  </ul>
+</section>
+
+<section id="fighting">
+  <h2>Fighting tips</h2>
+  <ul>
+    <li><b>Attack-move</b> (<kbd>Ctrl</kbd> + order) so your army fights whatever it meets instead of walking past.</li>
+    <li><b>Use control groups</b> (<kbd>Ctrl</kbd>+<kbd>1</kbd>) for your army, hero and a second squad. Double-tap the number to jump there.</li>
+    <li><b>Ring the bell</b> when raided: workers hide in City centers and Towers and make them shoot harder.</li>
+    <li><b>Attrition</b> wears down armies standing in enemy land. Bring a Supply wagon, or win fast.</li>
+    <li><b>High ground</b> gives your Ranged units +1 range.</li>
+    <li><b>Capture, don't raze:</b> taking a city with land soldiers gives you the city and 20% of their bank. It needs 2 minutes to settle before it works for you.</li>
+    <li>A player is out only when they have <b>no City center and no Fort</b>. A hidden Fort keeps you alive.</li>
+  </ul>
+</section>
+
+<section id="water">
+  <h2>Water and island maps</h2>
+  <ul>
+    <li>Build a Dock early. Your fishing boats feed you, and losing them early hurts a lot.</li>
+    <li>On Islands the first big sea battle often decides the game. Build Warships before you need them.</li>
+    <li>Bombers beat Warships; Warships beat Transports. Escort your Transports.</li>
+    <li>A Transport carries 10 population of land units. Click it with soldiers to board, then click land to unload.</li>
+  </ul>
+</section>
+
+<section id="heroes">
+  <h2>Using your hero</h2>
+  <ul>
+    <li>Keep your hero with the army: most passives help units nearby (6 tiles).</li>
+    <li>Heroes level up by dealing damage. Fighting monster camps early is a safe way to level.</li>
+    <li>The Ultimate comes at level 6 (from Rise). Save it for the big fight.</li>
+    <li>Heroes are tough but not unbeatable. Pull yours back when it is low; a fallen hero returns after 30 s + 10 per level, or right away for Gold.</li>
+    <li>Your faction resource pays for abilities. Don't spend it all just before you need the Ultimate.</li>
+  </ul>
+</section>
+
+<section id="factions">
+  <h2>Faction game plans</h2>
+
+  <div class="fac" style="border-color:#6B4423"><h3>Circuit Works</h3>
+  <p><b>Plan:</b> survive early, win late. Its units are a little weaker in Founding and the strongest of anyone in Dominion and Apex. Boom, keep a Tower up, and get to Dominion fast.</p>
+  <p><b>Tips:</b> Libraries make Data. <b>EMP Blast</b> stuns every enemy nearby for 6 s: use it, then charge. Fighters and Bombers are its strength.</p>
+  <p><b>Against the Circuit Works:</b> attack early before its machines grow.</p></div>
+
+  <div class="fac" style="border-color:#E07020"><h3>Radiant Order</h3>
+  <p><b>Plan:</b> a sturdy land army that heals itself. A great Turtle. Fight near Shrines, which heal your units.</p>
+  <p><b>Tips:</b> Mass Heal after a clash; Conversion steals an enemy's best unit (not heroes or Signature units). <b>Great Bell</b> makes allies near the hero invulnerable for 5 s, perfect for diving onto Towers.</p>
+  <p><b>Against the Radiant Order:</b> kill the healers first and don't fight a long battle in its land.</p></div>
+
+  <div class="fac" style="border-color:#A58BD6"><h3>Ashen Host</h3>
+  <p><b>Plan:</b> rush and fight. Every death in its land gives Souls, so let enemies come to you and make them pay.</p>
+  <p><b>Tips:</b> Raise the Fallen turns corpses into 3 skeletons. <b>Gates Open</b> summons a Demon Lord for 30 s. Its alliances last 6 minutes, but it can force truces with 3 or more players left.</p>
+  <p><b>Against the Ashen Host:</b> turtle up and out-grow its rush; avoid long fights inside its borders.</p></div>
+
+  <div class="fac" style="border-color:#3C9A3C"><h3>Wild Pack</h3>
+  <p><b>Plan:</b> fast raids with Wolf Packs on land. The Watering Hole brings free pets (up to 4).</p>
+  <p><b>Tips:</b> hunt wild animals for Instinct. Roar knocks enemies back and cancels their orders; <b>Stampede</b> is a long line of damage. The Kaiju only arrives in Apex.</p>
+  <p><b>Against the Wild Pack:</b> pick water maps; its navy is weak and it struggles on Islands.</p></div>
+
+  <div class="fac" style="border-color:#E8C020"><h3>Dungeon Delvers</h3>
+  <p><b>Plan:</b> keep your party alive. Dungeon Delvers' units level up as they fight (up to 3 levels), so veterans are worth protecting.</p>
+  <p><b>Tips:</b> clear monster camps for 120 Loot plus 100 Gold, and grab ruins early. Fireball for clumps; Rally the Party for armor; <b>Call the Dragon</b> burns a long line.</p>
+  <p><b>Against the Dungeon Delvers:</b> kill units before they level up; don't feed it easy fights.</p></div>
+
+  <div class="fac" style="border-color:#2F6FD0"><h3>World Tour</h3>
+  <p><b>Plan:</b> rule the sea. Its Warships are the strongest and its fishing is fastest. Boom behind a fleet.</p>
+  <p><b>Tips:</b> switch songs (attack or speed); the aura helps allies too. <b>Encore Concert</b> spreads the song to the whole map for 20 s. Sell extra Fans for resources. Its Heavy units are the weakest, so lean on Ranged and ships.</p>
+  <p><b>Against the World Tour:</b> fight it on land, away from the coast.</p></div>
+
+  <div class="fac" style="border-color:#B8BEC6"><h3>Bies Holdings</h3>
+  <p><b>Plan:</b> money wins. Keep Gold in the bank to earn Capital (interest), trade a lot, and hire mercenaries instantly when attacked.</p>
+  <p><b>Tips:</b> Buy Out and claims grab land without building; Bribe buys enemy units. <b>Hostile Takeover</b> steals an enemy building (not a City center or wonder). Tribute costs it no fee, so it is a great ally.</p>
+  <p><b>Against Bies Holdings:</b> raid its Merchants and Markets; a captured city takes 20% of its big bank.</p></div>
+
+  <div class="fac" style="border-color:#C62828"><h3>Volatile Lab</h3>
+  <p><b>Plan:</b> two extra workers at the start make a fast economy. Golems are tanky, and support magic swings fights.</p>
+  <p><b>Tips:</b> Reagents only come from the <b>Transmuter</b>, so build it early and feed it spare resources. Potion Toss buffs friends and weakens foes; Mutate gives +40% attack (with a small risk). <b>Transmutation Storm</b> turns nearby enemies into chickens for 8 s.</p>
+  <p><b>Against the Volatile Lab:</b> its faction resource is hard to earn, so pressure it before its tricks come online.</p></div>
+</section>
+
+<section id="ai">
+  <h2>Playing the computer</h2>
+  <table>
+    <tr><th>Level</th><th>What to expect</th></tr>
+    <tr><td>Beginner</td><td>Slow, small armies, first attack around minute 20, no hero abilities</td></tr>
+    <tr><td>Easy</td><td>A little faster; first attack around minute 14</td></tr>
+    <tr><td>Normal</td><td>A real game; first attack around minute 10</td></tr>
+    <tr><td>Hard</td><td>Full strength, no cheating</td></tr>
+  </table>
+  <p>Each computer family plays its own way:</p>
+  <ul>
+    <li><b>Rush:</b> Ashen Host, Volatile Lab, Dungeon Delvers attack early and often.</li>
+    <li><b>Boom:</b> World Tour, Bies Holdings, Circuit Works build up first. World Tour goes for the sea; Bies Holdings hires mercenaries when attacked.</li>
+    <li><b>Turtle:</b> Radiant Order builds towers and pushes late. It likes to ally with Dungeon Delvers and World Tour.</li>
+    <li><b>Mixed:</b> Wild Pack raids every couple of minutes. It likes to ally with World Tour.</li>
+  </ul>
+  <p>Personalities show too. The Ashen Host and Bies Holdings love attacking each other, the Volatile Lab backs whichever side is losing, and Circuit Works builds counters to your favourite unit.</p>
+</section>
+
+<section id="hidden">
+  <h2>Little-known facts</h2>
+  <ul>
+    <li>Ruins vanish when you leave Founding, so grab them first.</li>
+    <li>Pressing a dimmed button tells you exactly why it is locked.</li>
+    <li>Hold <kbd>Alt</kbd> to see every unit's health.</li>
+    <li>Clicking a forest or mine shows how many workers it can take, and a button selects them.</li>
+    <li>Rally a City center onto a Farm or forest, and new workers go straight to work.</li>
+    <li>Allies never suffer attrition in each other's land.</li>
+    <li>On King of the Hill, a new Crown holder is safe for 30 s, and allies share Crown time.</li>
+  </ul>
+  <div class="warn">The win rates and style results above come from computer-vs-computer test games. People play differently, so try everything!</div>
+</section>
+
+<p class="muted">Rise of Kin hints &amp; strategy guide. December 2026. See also the <a href="players_guide.html">Player's Guide</a>.</p>
+</main>
+</div>
+</body>
+</html>

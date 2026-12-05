@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rise of Kin – Player's Guide</title>
+<style>
+  :root { --ink:#1d2430; --soft:#5b6575; --line:#d9dee6; --bg:#f6f7f9; --card:#fff; --accent:#2f6fd0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 "Segoe UI", system-ui, -apple-system, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:linear-gradient(135deg,#1d2430,#34425a); color:#fff; padding:40px 24px 32px; }
+  header h1 { margin:0 0 6px; font-size:2.3em; letter-spacing:.5px; }
+  header p { margin:0; color:#c9d3e3; max-width:760px; }
+  .layout { display:grid; grid-template-columns:230px 1fr; gap:28px; max-width:1180px; margin:0 auto; padding:24px; }
+  nav { position:sticky; top:16px; align-self:start; font-size:.92em; }
+  nav a { display:block; color:var(--soft); text-decoration:none; padding:3px 0; }
+  nav a:hover { color:var(--accent); }
+  main { min-width:0; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:22px 26px; margin-bottom:22px; }
+  h2 { margin:0 0 12px; font-size:1.5em; border-bottom:2px solid var(--line); padding-bottom:6px; }
+  h3 { margin:20px 0 8px; font-size:1.15em; }
+  table { border-collapse:collapse; width:100%; margin:10px 0 14px; font-size:.94em; }
+  th, td { border-bottom:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:#eef1f5; }
+  kbd { font:600 .85em Consolas, monospace; background:#eef1f5; border:1px solid #c5ccd6; border-bottom-width:2px; border-radius:4px; padding:1px 6px; white-space:nowrap; }
+  .tip { background:#eef6ee; border-left:4px solid #3c9a3c; padding:10px 14px; border-radius:6px; margin:12px 0; }
+  .note { background:#fff6e5; border-left:4px solid #e8a020; padding:10px 14px; border-radius:6px; margin:12px 0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .faction { border:1px solid var(--line); border-radius:10px; overflow:hidden; background:#fff; }
+  .faction .bar { padding:10px 14px; color:#fff; font-weight:600; }
+  .faction .bar small { display:block; font-weight:400; opacity:.9; }
+  .faction .body { padding:10px 14px 12px; font-size:.93em; }
+  .faction .body p { margin:6px 0; }
+  .muted { color:var(--soft); }
+  @media (max-width:820px) { .layout { grid-template-columns:1fr; } nav { position:static; } }
+</style>
+</head>
+<body>
+<nav style="position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:10px 24px;background:#0f141c;border-bottom:1px solid #2c3543;font:15px 'Segoe UI',system-ui,sans-serif"><a href="index.html" style="color:#fff0d2;font-weight:700;text-decoration:none;margin-right:12px">Rise of Kin</a><a href="players_guide.html" style="color:#e4dfd5;text-decoration:none">Player's guide</a><a href="strategy_guide.html" style="color:#e4dfd5;text-decoration:none">Strategy guide</a><a href="online.html" style="color:#e4dfd5;text-decoration:none">Online play</a></nav>
+<header>
+  <h1>Rise of Kin</h1>
+  <p>Player's Guide. Eight families, four epochs, land, sea and air. Build cities, gather, grow your army and lead your hero to victory.</p>
+</header>
+<div class="layout">
+<nav>
+  <a href="#start">Getting started</a>
+  <a href="#controls">Controls</a>
+  <a href="#screen">The screen</a>
+  <a href="#economy">Resources &amp; economy</a>
+  <a href="#epochs">Epochs</a>
+  <a href="#units">Units &amp; counters</a>
+  <a href="#buildings">Buildings</a>
+  <a href="#land">Borders, attrition &amp; capture</a>
+  <a href="#heroes">Heroes</a>
+  <a href="#winning">Winning &amp; game options</a>
+  <a href="#diplomacy">Diplomacy</a>
+  <a href="#map">The map</a>
+  <a href="#factions">The eight factions</a>
+  <a href="#multiplayer">Playing together</a>
+  <a href="#vr">VR</a>
+  <a href="strategy_guide.html">→ Hints &amp; Strategy Guide</a>
+</nav>
+<main>
+
+<section id="start">
+  <h2>Getting started</h2>
+  <p>The main menu has <b>Tutorial</b>, <b>Skirmish</b>, <b>Host game</b>, <b>Join game</b>, <b>Load quicksave</b>, <b>Watch last replay</b> and <b>Quit</b>.</p>
+  <h3>Tutorial</h3>
+  <p>You play the Radiant Order against a Beginner Ashen Host on a small map. Ten short steps teach the basics: look around, pick a worker, gather Wood, build a House, train a worker, build a Barracks, train five soldiers, advance to the Rise epoch, attack-move, and win. You can skip a step or close the tutorial at any time.</p>
+  <h3>Skirmish</h3>
+  <p>Pick your faction, add computer players (Beginner, Easy, Normal or Hard), choose the map and options, and press <b>Start</b>. Beginner and Easy are gentle: they never get more than one epoch ahead of you. Hard is the full-strength computer.</p>
+  <h3>Your first few minutes</h3>
+  <ol>
+    <li>You start with a City center, your hero, 3 workers, 200 Food, 250 Wood and 100 Gold.</li>
+    <li>Keep the City center training workers. Send them to Food, Wood and the Metal and Gold mountains near your start.</li>
+    <li>Build Houses before you run out of population room, and a Barracks for soldiers.</li>
+    <li>Build a Library and research two techs, then <b>Advance</b> to the next epoch from the Library.</li>
+  </ol>
+  <div class="tip">Press <kbd>F1</kbd> in a match to show or hide the key help. It shows by itself for the first 75 seconds.</div>
+</section>
+
+<section id="controls">
+  <h2>Controls (keyboard and mouse)</h2>
+  <p>There are two mouse schemes. Change it in the lobby (<b>Mouse</b>) or press <kbd>F2</kbd> during a match.</p>
+  <ul>
+    <li><b>Right-click commands</b> (default): left button selects, right button gives orders.</li>
+    <li><b>Left-click commands</b>: left on your own things selects, left anywhere else gives orders, right attacks.</li>
+  </ul>
+  <h3>Camera</h3>
+  <table>
+    <tr><th>Do this</th><th>To</th></tr>
+    <tr><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys, mouse at the screen edge, or hold the middle button and drag</td><td>Move the camera</td></tr>
+    <tr><td>Mouse wheel</td><td>Zoom</td></tr>
+    <tr><td>Click or drag on the minimap</td><td>Jump the camera there</td></tr>
+  </table>
+  <h3>Selecting</h3>
+  <table>
+    <tr><th>Do this</th><th>To</th></tr>
+    <tr><td>Left-click</td><td>Select one unit or building</td></tr>
+    <tr><td>Drag a box</td><td>Select your units. Soldiers are picked first; if there are none, workers.</td></tr>
+    <tr><td><kbd>Shift</kbd> + click or drag</td><td>Add to (or remove from) the selection</td></tr>
+    <tr><td>Double-click a unit or building</td><td>Select all of that type on screen</td></tr>
+    <tr><td>Drag with <kbd>Alt</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd> / <kbd>Ctrl</kbd>+<kbd>Alt</kbd> / <kbd>Alt</kbd>+<kbd>Shift</kbd></td><td>Only combat units / only workers / only siege / only aircraft</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>1</kbd>–<kbd>9</kbd>, then <kbd>1</kbd>–<kbd>9</kbd></td><td>Save a group, then pick it again. Press the number twice to jump to the group.</td></tr>
+    <tr><td><kbd>.</kbd> &nbsp; <kbd>,</kbd></td><td>Next idle worker / next idle soldier (also the "Idle" buttons on the left)</td></tr>
+    <tr><td><kbd>H</kbd> &nbsp; <kbd>Home</kbd></td><td>Select your hero / your City center</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>Clear the selection, cancel placing or aiming</td></tr>
+    <tr><td>Hold <kbd>Alt</kbd></td><td>Show health bars on everything</td></tr>
+  </table>
+  <h3>Orders</h3>
+  <p>One click does the obvious thing (the cursor shows what will happen): attack an enemy, gather from a forest or mine, work a Farm, help build, repair your damaged building, board your Transport, or simply move.</p>
+  <table>
+    <tr><th>Do this</th><th>To</th></tr>
+    <tr><td><kbd>Ctrl</kbd> + order</td><td>Attack-move: fight everything on the way</td></tr>
+    <tr><td><kbd>Shift</kbd> + order</td><td>Queue it after the current order (waypoints, several buildings)</td></tr>
+    <tr><td><kbd>G</kbd></td><td>Stop</td></tr>
+    <tr><td>Hold the order button and drag sideways</td><td>Formation: sets the front line. While holding, left-click switches Line / Block / Column and the wheel makes it wider or deeper.</td></tr>
+    <tr><td>Select a building, then right-click</td><td>Rally point. Click a Farm, forest or mine to send new workers straight to work; click the building itself to clear it.</td></tr>
+  </table>
+  <h3>Building and the command grid</h3>
+  <p>The 8 buttons at the bottom right use <kbd>Q</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> / <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd>. Long menus have a <b>More</b> button on <kbd>V</kbd>. A dimmed button tells you why it is locked when you press it.</p>
+  <ul>
+    <li>A worker's first page: House, Farm, City center, Lumber camp, Mine camp, "Where needed", Barracks, More.</li>
+    <li>Placing: green means it can go there, red means it can't (the message says why). Left-click to place, <kbd>Shift</kbd>+click to keep placing, right-click or <kbd>Esc</kbd> to cancel.</li>
+    <li>A selected hero shows its abilities on <kbd>Q</kbd> <kbd>E</kbd> <kbd>R</kbd>. For an ability that needs a target, left-click the target; right-click cancels.</li>
+    <li>City centers also have <b>Auto-work</b> (new workers go to whatever you are shortest of), <b>Ring bell</b> (workers hide inside) and <b>All clear</b>.</li>
+  </ul>
+  <h3>Other keys</h3>
+  <table>
+    <tr><td><kbd>F1</kbd> key help</td><td><kbd>F3</kbd> diplomacy</td><td><kbd>P</kbd> pause</td><td><kbd>M</kbd> music on/off</td></tr>
+    <tr><td><kbd>F6</kbd> quicksave</td><td><kbd>F7</kbd> quickload</td><td><kbd>F5</kbd> save replay</td><td><kbd>F9</kbd> watch the replay</td></tr>
+    <tr><td><kbd>Enter</kbd> chat (network games)</td><td colspan="3"><kbd>F10</kbd> back to the main menu (straight away, no question)</td></tr>
+  </table>
+  <div class="note"><b>On a Mac:</b> the keys are the same; use the Control key, not Command. Trackpads have no middle button, so pan with the keys or the screen edge. Laptop F-keys may need <kbd>fn</kbd>.</div>
+</section>
+
+<section id="screen">
+  <h2>The screen</h2>
+  <ul>
+    <li><b>Top bar:</b> your faction; Food, Wood, Metal and Gold with "gathered / cap per minute" and how many workers are on each (amber near the cap, red at it); your faction resource; population used / room; Power (from the Dominion epoch); your epoch with four pips; timers (wonder, territory, Crown, time left, peace).</li>
+    <li><b>Left:</b> Idle workers and Idle military buttons, and a feed of events ("We are under attack!", lost buildings, epochs, research done).</li>
+    <li><b>Bottom:</b> minimap, the selected thing's picture and health, what it beats and is weak to, its stats and what it is doing, the training queue, and the command grid.</li>
+  </ul>
+</section>
+
+<section id="economy">
+  <h2>Resources &amp; economy</h2>
+  <table>
+    <tr><th>Resource</th><th>Where it comes from</th></tr>
+    <tr><td>Food</td><td>Farms (next to a City center, up to 5 per city, 2 workers each), hunting wild animals, Fishing boats at fish schools</td></tr>
+    <tr><td>Wood</td><td>Forests. Build a Lumber camp close by (8 can cut per camp)</td></tr>
+    <tr><td>Metal, Gold</td><td>Mountains (4–8 workers each, by size). Build a Mine camp. Gold also comes from taxes, trade and the Market</td></tr>
+    <tr><td>Power</td><td>From the Dominion epoch: a Power Plant next to a Power site (needs the Engineering tech). Pays for Signature units and the last wonders</td></tr>
+    <tr><td>Faction resource</td><td>Each family has its own (see <a href="#factions">factions</a>). Spent on hero abilities, faction techs and Signature units</td></tr>
+  </table>
+  <ul>
+    <li><b>Nothing runs out.</b> Forests, mountains and fields never empty.</li>
+    <li><b>Gathering cap:</b> you can gather at most 500 of each resource per minute in Founding, 800 in Rise, 1,100 in Dominion and 1,400 in Apex. Each extra City center adds 50%, and each Commerce tech adds 25%. Watch the numbers turn amber and red.</li>
+    <li><b>Outside your borders</b> workers gather at 75%.</li>
+    <li><b>Population:</b> each House and City center gives 10 room. The limit starts at 100 and each of the four Military techs adds 25 (up to 200). Most units take 1; Fighters and Transports 2; Siege, Bombers and Warships 3; Signature units 4; your hero takes none.</li>
+    <li><b>Cities:</b> you can have 2, 3, 4 and 5 City centers in the four epochs. New ones go inside your borders and cost 400 Wood + 200 Gold.</li>
+    <li><b>Taxes:</b> each City center pays 6 Gold every 20 seconds (more with Civic techs).</li>
+    <li><b>Trade:</b> after the Barter tech, Merchants carry goods between your Market and a City center or Market at least 12 tiles away. Longer routes pay more, and routes between allies pay both.</li>
+    <li><b>Market:</b> buy or sell Food, Wood or Metal for Gold. Prices move as you trade and drift back.</li>
+    <li><b>Plunder:</b> when a city falls, the winner takes 20% of the loser's banked Food, Wood, Metal and Gold.</li>
+  </ul>
+</section>
+
+<section id="epochs">
+  <h2>Epochs</h2>
+  <p>Advance at the <b>Library</b>. It costs Food and Gold and needs a few techs from your current epoch. Your units upgrade in place, growing stronger each epoch (×1.35, ×1.8, ×2.4 HP and attack).</p>
+  <table>
+    <tr><th>Epoch</th><th>To get there</th><th>Unlocks</th></tr>
+    <tr><td>I Founding</td><td>Start</td><td>Workers, Light, Heavy, Ranged, Warship, Transport; Towers, Market, core buildings</td></tr>
+    <tr><td>II Rise</td><td>400 Food + 200 Gold, 2 Founding techs</td><td>Siege, Anti-air, Fighters; Fort, Workshop, Airfield, your unique building</td></tr>
+    <tr><td>III Dominion</td><td>1,000 Food + 600 Gold, 3 Rise techs</td><td>Bombers, Signature units (up to 2), Power, your faction wonder</td></tr>
+    <tr><td>IV Apex</td><td>2,000 Food + 1,200 Gold, 3 Dominion techs</td><td>Monument of Ages, Wild Pack's Kaiju</td></tr>
+  </table>
+</section>
+
+<section id="units">
+  <h2>Units &amp; counters</h2>
+  <p>Every family has the same twelve kinds of unit. Each family gives them its own names, looks and small twists. Rock-paper-scissors decides most fights: a unit does <b>×1.5</b> damage to what it beats and <b>×0.75</b> to what beats it.</p>
+  <table>
+    <tr><th>Unit</th><th>Cost</th><th>Good against</th><th>Weak against</th></tr>
+    <tr><td>Light (fast)</td><td>40 Food, 20 Wood</td><td>Ranged, Siege</td><td>Heavy</td></tr>
+    <tr><td>Heavy (tough)</td><td>60 Food, 40 Metal</td><td>Light</td><td>Ranged</td></tr>
+    <tr><td>Ranged</td><td>40 Food, 40 Wood</td><td>Heavy</td><td>Light</td></tr>
+    <tr><td>Siege (Rise)</td><td>120 Wood, 80 Metal</td><td>Buildings (×3)</td><td>Light</td></tr>
+    <tr><td>Anti-air (Rise)</td><td>50 Wood, 50 Metal</td><td>Fighters, Bombers</td><td>Light, Heavy</td></tr>
+    <tr><td>Fighter (Rise)</td><td>100 Wood, 60 Gold</td><td>Bombers, Fighters</td><td>Anti-air</td></tr>
+    <tr><td>Bomber (Dominion)</td><td>120 Wood, 80 Gold</td><td>Land units, buildings</td><td>Fighters, Anti-air</td></tr>
+    <tr><td>Warship</td><td>150 Wood, 50 Gold</td><td>Ships, the coast</td><td>Bombers</td></tr>
+    <tr><td>Transport</td><td>120 Wood</td><td colspan="2">Carries 10 population of land units across water</td></tr>
+    <tr><td>Signature (Dominion)</td><td>Metal, Gold, Power and faction resource</td><td colspan="2">Your family's giant: one-of-a-kind and very strong (2 at most)</td></tr>
+  </table>
+  <ul>
+    <li><b>Aircraft:</b> swords and siege can't hit them. Ranged units and buildings do half damage; Anti-air and Fighters do full damage. Fighters carry 6 shots and Bombers one run, then fly home to rearm.</li>
+    <li><b>Buildings:</b> Siege does triple damage and Bombers double. Heavy units do half, and everything else a quarter.</li>
+    <li><b>High ground</b> gives Ranged units +1 range.</li>
+    <li>Support units: Supply wagon (Barracks, after Tactics), Merchant (Market), Fishing boat (Dock).</li>
+  </ul>
+</section>
+
+<section id="buildings">
+  <h2>Buildings</h2>
+  <table>
+    <tr><th>Building</th><th>What it does</th></tr>
+    <tr><td>City center</td><td>Trains workers, takes every resource, grows borders, shoots, shelters 15 workers</td></tr>
+    <tr><td>House</td><td>+10 population room</td></tr>
+    <tr><td>Farm</td><td>Food, next to a City center</td></tr>
+    <tr><td>Lumber camp, Mine camp</td><td>Drop-off for Wood, Metal and Gold</td></tr>
+    <tr><td>Barracks, Range</td><td>Light, Heavy and Supply wagons / Ranged units</td></tr>
+    <tr><td>Library</td><td>Research and epoch advances</td></tr>
+    <tr><td>Market</td><td>Merchants and buying and selling</td></tr>
+    <tr><td>Dock</td><td>Warships, Transports, Fishing boats (on the shore)</td></tr>
+    <tr><td>Tower</td><td>Shoots, grows borders a little, shelters 4 workers</td></tr>
+    <tr><td>Fort (Rise)</td><td>A tough fortress that trains soldiers and grows borders. It can stand up to 6 tiles outside your border, and counts as a city for staying alive.</td></tr>
+    <tr><td>Workshop, Airfield (Rise)</td><td>Siege and Anti-air / Fighters and Bombers</td></tr>
+    <tr><td>Unique building (Rise)</td><td>Earns your faction resource and trains your Signature unit</td></tr>
+    <tr><td>Power Plant (Dominion)</td><td>Power, next to a Power site</td></tr>
+    <tr><td>Wonders</td><td>Colossus, Great Library, Lighthouse and Monument of Ages (one each per map), plus your own faction wonder (Dominion)</td></tr>
+  </table>
+  <p>Workers repair your buildings; full repair costs half the building's price.</p>
+</section>
+
+<section id="land">
+  <h2>Borders, attrition &amp; capturing cities</h2>
+  <ul>
+    <li><b>Borders</b> grow from City centers, Towers, Forts and faction wonders. Some techs push them further.</li>
+    <li><b>Attrition:</b> enemy units inside your land slowly lose health (1% every 2 seconds; heroes half that). A <b>Supply wagon</b> stops attrition for friendly units within 8 tiles, and Forts and City centers protect too. Allies never suffer attrition in each other's land.</li>
+    <li><b>Capturing:</b> when land soldiers beat a City center down, they <b>capture</b> it (it changes hands at 25% health). For 2 minutes it settles in and does nothing. Siege, aircraft and fire <b>destroy</b> cities instead.</li>
+    <li><b>Ring the bell</b> to send workers into City centers and Towers. Every worker inside makes the building shoot harder.</li>
+  </ul>
+</section>
+
+<section id="heroes">
+  <h2>Heroes</h2>
+  <ul>
+    <li>Your hero starts with you and takes no population.</li>
+    <li>Heroes level up from fighting (each level +8% health and attack). The highest level is 3, 6, 8 and 10 in the four epochs.</li>
+    <li>Each hero has a <b>passive</b> power, <b>Ability 1</b> (level 1), <b>Ability 2</b> (level 3) and an <b>Ultimate</b> (level 6, so from the Rise epoch). Abilities cost your faction resource and need time to recharge.</li>
+    <li>If your hero falls, it returns at your City center after 30 seconds + 10 per level, or right away for Gold (<b>Revive hero</b> on the City center).</li>
+    <li>Heroes, Signature units, buildings and wonders can't be converted.</li>
+  </ul>
+</section>
+
+<section id="winning">
+  <h2>Winning &amp; game options</h2>
+  <p>You are out when you have no City center and no Fort left. The lobby chooses how a game can be won:</p>
+  <table>
+    <tr><th>Victory setting</th><th>How to win</th></tr>
+    <tr><td>Conquest and Wonder (default)</td><td>Knock everyone out, or hold a victory wonder (your faction wonder or the Monument of Ages) for 10 minutes</td></tr>
+    <tr><td>Conquest only</td><td>Knock everyone out</td></tr>
+    <tr><td>Conquest, Wonder and Territory</td><td>…or hold 70% of the land for 3 minutes</td></tr>
+    <tr><td>King of the Hill</td><td>The Crown wakes at minute 30. Hold it for 8 minutes in total; allies share the time</td></tr>
+  </table>
+  <p>Other lobby options: <b>map type</b> and <b>size</b>, <b>game speed</b> (Slow, Normal, Fast), <b>peace time</b> (0–20 minutes), <b>time limit</b> (none, or 60–180 minutes; highest score wins at the limit), teams, colors, a map seed, and <b>Lock teams</b> (no diplomacy).</p>
+</section>
+
+<section id="diplomacy">
+  <h2>Diplomacy</h2>
+  <p>Press <kbd>F3</kbd>. Each player is an Enemy, Neutral or Ally. You can declare war alone, but an alliance needs both sides. You can also offer a ceasefire, share vision and send tribute (100 Food, Wood or Gold; a 10% fee). Teams set in the lobby start allied.</p>
+</section>
+
+<section id="map">
+  <h2>The map</h2>
+  <ul>
+    <li><b>Map types:</b> Continental, Coastal, Inland Sea, Highlands, Islands, Archipelago and Team Islands. On island maps you need Docks, Warships and Transports.</li>
+    <li><b>Ruins</b> give a pile of resources, a free soldier, a peek at the map, or a cheaper next tech. Collect them during the Founding epoch: they're gone once you advance.</li>
+    <li><b>Monster camps</b> (one per side) guard 100 Gold for whoever clears them.</li>
+    <li><b>Wild animals</b> give 75 Food each when hunted.</li>
+    <li><b>Fish schools</b> feed Fishing boats; every start has one, more on water maps.</li>
+    <li><b>Power sites</b> are where Power Plants go (Dominion). Worth fighting over.</li>
+    <li><b>Relics</b>: a Merchant can tap one for a steady trickle of Gold and faction resource.</li>
+  </ul>
+</section>
+
+<section id="factions">
+  <h2>The eight factions</h2>
+  <div class="grid">
+    <div class="faction"><div class="bar" style="background:#6B4423">Circuit Works<small>Tech, mechs and drones · resource: Data</small></div><div class="body">
+      <p><b>Special:</b> weak early, strongest late. Units get stronger each epoch than anyone else's.</p>
+      <p><b>Data</b> from the Uplink Array, each Library, and ruins.</p>
+      <p><b>Hero:</b> Tinkerer (repairs nearby) · Overclock (faster attacks) · Deploy Turret · <b>EMP Blast</b>: stuns all enemies nearby for 6 s.</p>
+      <p><b>Signature:</b> Titan Mech. <b>Wonder:</b> The Mainframe (reveals the map, doubles Data).</p></div></div>
+    <div class="faction"><div class="bar" style="background:#E07020">Radiant Order<small>Cathedrals, organs and bells · resource: Faith</small></div><div class="body">
+      <p><b>Special:</b> heals and converts. The Shrine earns Faith and heals units around it.</p>
+      <p><b>Hero:</b> Organ Stops (switch healing or armor) · Mass Heal · Conversion (steal an enemy unit) · <b>Great Bell</b>: allies can't be hurt for 5 s.</p>
+      <p><b>Signature:</b> Archangel (flies, heals). <b>Wonder:</b> Grand Cathedral (heals units in its land).</p></div></div>
+    <div class="faction"><div class="bar" style="background:#A58BD6">Ashen Host<small>Underworld and apocalypse · resource: Souls</small></div><div class="body">
+      <p><b>Special:</b> Souls from the Soul Well and from every death inside its land. Its alliances last only 6 minutes, but it can force truces.</p>
+      <p><b>Hero:</b> Dread (weakens enemies nearby) · Raise the Fallen (3 skeletons from corpses) · Soul Drain · <b>Gates Open</b>: a Demon Lord for 30 s.</p>
+      <p><b>Signature:</b> Demon Lord. <b>Wonder:</b> Gate of Hades (a Demon Lord every 90 s).</p></div></div>
+    <div class="faction"><div class="bar" style="background:#3C9A3C">Wild Pack<small>Animals of land, sea and air · resource: Instinct</small></div><div class="body">
+      <p><b>Special:</b> the Watering Hole attracts free animal pets (up to 4). Instinct from kills and hunting.</p>
+      <p><b>Hero</b> (rides a lion): Beastmaster (speed aura) · Tame · Roar (pushes enemies back) · <b>Stampede</b>: a charging line of damage.</p>
+      <p><b>Signature:</b> Kaiju (Apex only). <b>Wonder:</b> World Tree (heals, more pets).</p></div></div>
+    <div class="faction"><div class="bar" style="background:#E8C020;color:#1d2430">Dungeon Delvers<small>Adventuring parties and dragons · resource: Loot</small></div><div class="body">
+      <p><b>Special:</b> units level up as they fight (up to 3 levels). Loot from ruins and monster camps.</p>
+      <p><b>Hero:</b> Party Leader (+8% to nearby units) · Fireball · Rally the Party (armor) · <b>Call the Dragon</b>: a fiery line of damage.</p>
+      <p><b>Signature:</b> Ancient Dragon. <b>Wonder:</b> Dragon's Hoard (more Loot).</p></div></div>
+    <div class="faction"><div class="bar" style="background:#2F6FD0">World Tour<small>Traveling band and the sea · resource: Fans</small></div><div class="body">
+      <p><b>Special:</b> the strongest Warships and faster fishing. Fans can be sold for other resources.</p>
+      <p><b>Hero:</b> Music Aura (switch attack or speed; helps allies too) · Power Chord · Crowd Surf (jump to a Tour Stop) · <b>Encore Concert</b>: its song reaches the whole map for 20 s.</p>
+      <p><b>Signature:</b> Headliner Stage. <b>Wonder:</b> World Tour Arena.</p></div></div>
+    <div class="faction"><div class="bar" style="background:#B8BEC6;color:#1d2430">Bies Holdings<small>Money, trade and mercenaries · resource: Capital</small></div><div class="body">
+      <p><b>Special:</b> Capital is interest on banked Gold. The Bank hires soldiers instantly, and Capital buys land. No fee on tribute.</p>
+      <p><b>Hero:</b> Insurance (refund when units fall) · Bribe (buy an enemy unit) · Buy Out (claim land) · <b>Hostile Takeover</b>: take an enemy building (not a City center or wonder).</p>
+      <p><b>Signature:</b> Private Army (a squad of 5). <b>Wonder:</b> Stock Exchange.</p></div></div>
+    <div class="faction"><div class="bar" style="background:#C62828">Volatile Lab<small>Alchemy and mad science · resource: Reagents</small></div><div class="body">
+      <p><b>Special:</b> starts with 2 extra workers. Reagents only come from the Transmuter (100 of a resource → 50 Reagents, or 60 of another resource).</p>
+      <p><b>Hero:</b> Volatile (random boosts nearby) · Potion Toss · Mutate · <b>Transmutation Storm</b>: nearby enemies become chickens for 8 s.</p>
+      <p><b>Signature:</b> Abomination. <b>Wonder:</b> Philosopher's Stone (transmuting loses nothing).</p></div></div>
+  </div>
+</section>
+
+<section id="multiplayer">
+  <h2>Playing together</h2>
+  <ul>
+    <li><b>Host game:</b> set an Open slot for each friend. The lobby shows your address. Games use UDP port 27960, and the game also tries to open the router for you.</li>
+    <li><b>Join game:</b> pick a game from "Games on your network" or type the host's address, enter your name, and choose your faction while the host sets up.</li>
+    <li>Everyone needs the same version of the game. If a player leaves, the computer takes over their side; if the host leaves, the game ends.</li>
+    <li>Network games can't be quicksaved. <kbd>P</kbd> pauses for everyone. <kbd>Enter</kbd> opens chat.</li>
+    <li><b>Saves and replays:</b> one quicksave slot (<kbd>F6</kbd>/<kbd>F7</kbd>). Replays are saved with <kbd>F5</kbd>, <kbd>F9</kbd> or the "Watch replay" button after a game.</li>
+  </ul>
+</section>
+
+<section id="vr">
+  <h2>VR (Quest and PC VR)</h2>
+  <p>The game sits on a table in front of you.</p>
+  <ul>
+    <li><b>Right trigger:</b> select (pull twice for all of a type, drag to box-select), place buildings, aim abilities, press buttons.</li>
+    <li><b>A:</b> give an order, or cancel. <b>Hold X:</b> like Shift (add, queue, keep placing).</li>
+    <li><b>Grip the map</b> with one hand to move it; with two hands to zoom and turn. Sticks also pan, zoom and turn.</li>
+    <li>Grip the table's corner knobs to move or resize it. Hold the Meta button to recenter.</li>
+    <li>The <b>wrist card</b> has resources, idle and army buttons, groups 1–5, Stop and the command grid. Its <b>Menu</b> has pause, saves, music, diplomacy and settings (hand, turning, passthrough, reset table).</li>
+  </ul>
+</section>
+
+<p class="muted">Rise of Kin player's guide. Numbers match the game as of December 2026. See also the <a href="strategy_guide.html">Hints &amp; Strategy Guide</a>.</p>
+</main>
+</div>
+</body>
+</html>

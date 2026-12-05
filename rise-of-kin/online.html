@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rise of Kin – Playing online</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="top"><a class="brand" href="index.html">Rise of Kin</a><a href="players_guide.html">Player's guide</a><a href="strategy_guide.html">Strategy guide</a><a href="online.html">Online play</a></nav>
+<main><section>
+<h1>Playing over the internet</h1>
+<p>Rise of Kin needs no game servers. One player hosts; everyone else connects straight to the host's computer. Only player commands travel over the network (a few hundred bytes a second), so any home connection is fine.</p>
+<h2>On the same network (LAN)</h2>
+<ol>
+<li>The host chooses <strong>Host game</strong>. Slot 2 becomes "Open (network player)"; set more slots to Open for more players.</li>
+<li>Everyone else chooses <strong>Join game</strong>. The host appears under "Games on your network"; pick it and press <strong>Join</strong>.</li>
+<li>Each player picks a faction. The host sets teams, the map and AI players, then presses <strong>Start</strong>.</li>
+</ol>
+<p>The first time, Windows asks whether to let Rise of Kin through the firewall. Allow it on private networks.</p>
+<h2>Over the internet</h2>
+<p>The host's router must let other players reach UDP port <strong>27960</strong>.</p>
+<h3>Automatic (UPnP)</h3>
+<p>When you host, the game asks your router to open the port. The lobby then says either:</p>
+<ul>
+<li>"Over the internet, friends join with <strong>1.2.3.4:27960</strong>": send that address to your friends. They type it into <strong>Host address</strong> on the Join screen. Done.</li>
+<li>"Internet play needs UDP port 27960 forwarded...": your router has UPnP turned off. Use one of the options below.</li>
+</ul>
+<p>The game closes the port again when the match ends.</p>
+<h3>Forward the port by hand</h3>
+<ol>
+<li>Find your PC's local address: the lobby shows it (for example <code>192.168.1.20</code>).</li>
+<li>Open your router's settings page (often <code>192.168.1.1</code> or <code>192.168.0.1</code>; the address and password are usually on a sticker on the router).</li>
+<li>Find <strong>Port forwarding</strong> (sometimes under "NAT", "Virtual servers" or "Gaming").</li>
+<li>Add a rule: protocol <strong>UDP</strong>, external port <strong>27960</strong>, internal port <strong>27960</strong>, internal address your PC's local address.</li>
+<li>Find your public address by searching "what is my IP" in a browser, and send <code>that-address:27960</code> to your friends.</li>
+</ol>
+<h3>No router access? Use a free VPN</h3>
+<p><a href="https://tailscale.com">Tailscale</a> or <a href="https://www.zerotier.com">ZeroTier</a> put everyone on one private network over the internet, free for small groups:</p>
+<ol>
+<li>Everyone installs it and joins the same network (Tailscale: sign in with the same account, or share the host's machine).</li>
+<li>The host chooses <strong>Host game</strong>.</li>
+<li>Everyone else types the host's Tailscale / ZeroTier address (for example <code>100.101.102.103</code>) into <strong>Host address</strong> and presses <strong>Join</strong>.</li>
+</ol>
+<h2>During the match</h2>
+<ul>
+<li><strong>P</strong> pauses and resumes for everyone. <strong>Enter</strong> opens chat.</li>
+<li>If someone's commands are late, everyone waits and the screen says "Waiting for other players...".</li>
+<li>If a player leaves, an AI takes over their side.</li>
+<li>If the host leaves, the match ends for everyone (the host carries the match).</li>
+<li>If the games ever stop matching ("OUT OF SYNC"), the match stops and saves <code>desync.rokreplay</code> in the game's replay folder. Please send that file to the game's developer.</li>
+</ul>
+<h2>Everyone needs the same version</h2>
+<p>The lobby compares the rules data and the sim version of every player. A player with a different version can't start; update the game so everyone matches. The host picks the map type and size; joining players see both in the lobby.</p>
+<h2>Later</h2>
+<p>Steam (lobbies, invites and relay servers so nobody needs to open ports) comes with the Steam release.</p>
+</section></main>
+</body>
+</html>
