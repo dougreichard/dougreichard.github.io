@@ -12,21 +12,24 @@
 :root { --bg:#0f141c; --card:#1a212c; --ink:#e4dfd5; --soft:#a9a296; --line:#2c3543; --head:#ffffff; }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
-main { max-width:1060px; margin:0 auto; padding:48px 20px 40px; }
+main { max-width:1000px; margin:0 auto; padding:48px 20px 40px; }
 h1 { color:var(--head); font-size:2.1em; margin:0 0 6px; line-height:1.2; }
 .intro { color:var(--soft); margin:0 0 30px; max-width:680px; }
-.projects { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px; }
+.projects { display:flex; flex-direction:column; gap:26px; }
 .p { display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-top:4px solid var(--c); border-radius:10px; overflow:hidden; }
-.p > a.pic { display:block; aspect-ratio:630/500; overflow:hidden; background:#000; }
-.p > a.pic img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .25s; }
-.p > a.pic:hover img { transform:scale(1.03); }
-.body { padding:16px 20px 20px; display:flex; flex-direction:column; flex:1; }
+.p > a.pic { display:block; overflow:hidden; background:#000; }
+.p > a.pic img { display:block; width:100%; height:auto; transition:transform .25s; }
+.p > a.pic:hover img { transform:scale(1.015); }
+.body { padding:16px 24px 20px; display:grid; grid-template-columns:1fr auto; gap:0 24px; align-items:end; }
+.body > * { grid-column:1; }
+.body > .links { grid-column:2; grid-row:1 / span 4; }
+@media (max-width:640px) { .body { display:block; } }
 .body h2 { margin:0 0 4px; font-size:1.35em; }
 .body h2 a { color:var(--head); text-decoration:none; }
 .kind { color:var(--c); font-weight:600; font-size:.9em; margin:0 0 8px; }
-.body p { margin:0 0 10px; }
+.body p { margin:0 0 8px; }
 .plat { color:var(--soft); font-size:.9em; }
-.links { margin-top:auto; padding-top:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.links { padding-top:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
 .btn { display:inline-block; background:var(--c); color:#111; text-decoration:none; font-weight:700; padding:8px 16px; border-radius:6px; }
 .btn:hover { filter:brightness(1.1); }
 .links a.alt { color:var(--ink); font-size:.92em; }
@@ -40,7 +43,7 @@ footer { color:var(--soft); font-size:.88em; margin-top:34px; }
 
 <div class="projects">
 <div class="p" style="--c:#e8a640">
-<a class="pic" href="rise-of-kin/index.html"><img src="rise-of-kin/images/cover.png" alt="Rise of Kin"></a>
+<a class="pic" href="rise-of-kin/index.html"><img src="rise-of-kin/images/banner.png" alt="Rise of Kin"></a>
 <div class="body">
 <h2><a href="rise-of-kin/index.html">Rise of Kin</a></h2>
 <p class="kind">Real-time strategy</p>
@@ -51,7 +54,7 @@ footer { color:var(--soft); font-size:.88em; margin-top:34px; }
 </div>
 
 <div class="p" style="--c:#5fd0f0">
-<a class="pic" href="family-games/index.html"><img src="family-games/images/itch-cover.jpg" alt="Family Games"></a>
+<a class="pic" href="family-games/index.html"><img src="family-games/images/itch-header.jpg" alt="Family Games"></a>
 <div class="body">
 <h2><a href="family-games/index.html">Family Games</a></h2>
 <p class="kind">Party games</p>
@@ -62,7 +65,7 @@ footer { color:var(--soft); font-size:.88em; margin-top:34px; }
 </div>
 
 <div class="p" style="--c:#ffc94a">
-<a class="pic" href="hunkle-bunkle/index.html"><img src="hunkle-bunkle/images/cover.jpg" alt="Hunkle Bunkle"></a>
+<a class="pic" href="hunkle-bunkle/index.html"><img src="hunkle-bunkle/images/banner.jpg" alt="Hunkle Bunkle"></a>
 <div class="body">
 <h2><a href="hunkle-bunkle/index.html">Hunkle Bunkle</a></h2>
 <p class="kind">3D action-adventure</p>
