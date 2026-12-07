@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family game projects</title>
+<meta name="description" content="Games made for the family: Rise of Kin, Family Games and Hunkle Bunkle.">
+<meta property="og:title" content="Family game projects">
+<meta property="og:description" content="Games made for the family: Rise of Kin, Family Games and Hunkle Bunkle.">
+<meta property="og:image" content="https://dougreichard.github.io/family-games/images/itch-cover.jpg">
+<style>
+:root { --bg:#0f141c; --card:#1a212c; --ink:#e4dfd5; --soft:#a9a296; --line:#2c3543; --head:#ffffff; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+main { max-width:1060px; margin:0 auto; padding:48px 20px 40px; }
+h1 { color:var(--head); font-size:2.1em; margin:0 0 6px; line-height:1.2; }
+.intro { color:var(--soft); margin:0 0 30px; max-width:680px; }
+.projects { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px; }
+.p { display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-top:4px solid var(--c); border-radius:10px; overflow:hidden; }
+.p > a.pic { display:block; aspect-ratio:630/500; overflow:hidden; background:#000; }
+.p > a.pic img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .25s; }
+.p > a.pic:hover img { transform:scale(1.03); }
+.body { padding:16px 20px 20px; display:flex; flex-direction:column; flex:1; }
+.body h2 { margin:0 0 4px; font-size:1.35em; }
+.body h2 a { color:var(--head); text-decoration:none; }
+.kind { color:var(--c); font-weight:600; font-size:.9em; margin:0 0 8px; }
+.body p { margin:0 0 10px; }
+.plat { color:var(--soft); font-size:.9em; }
+.links { margin-top:auto; padding-top:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.btn { display:inline-block; background:var(--c); color:#111; text-decoration:none; font-weight:700; padding:8px 16px; border-radius:6px; }
+.btn:hover { filter:brightness(1.1); }
+.links a.alt { color:var(--ink); font-size:.92em; }
+footer { color:var(--soft); font-size:.88em; margin-top:34px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Family game projects</h1>
+<p class="intro">Games made for our family, built with Claude (Anthropic). Each one is a private project shared with family and friends; the pages below say what they are and how they play.</p>
+
+<div class="projects">
+<div class="p" style="--c:#e8a640">
+<a class="pic" href="rise-of-kin/index.html"><img src="rise-of-kin/images/cover.png" alt="Rise of Kin"></a>
+<div class="body">
+<h2><a href="rise-of-kin/index.html">Rise of Kin</a></h2>
+<p class="kind">Real-time strategy</p>
+<p>A family real-time strategy game: eight heroes, four epochs, land, sea and air.</p>
+<p class="plat">Windows, Mac, Quest 3 and PC VR · private beta</p>
+<div class="links"><a class="btn" href="rise-of-kin/index.html">Learn more</a><a class="alt" href="https://i-talk-in-pictures.itch.io/rise-of-kin">itch.io page</a></div>
+</div>
+</div>
+
+<div class="p" style="--c:#5fd0f0">
+<a class="pic" href="family-games/index.html"><img src="family-games/images/itch-cover.jpg" alt="Family Games"></a>
+<div class="body">
+<h2><a href="family-games/index.html">Family Games</a></h2>
+<p class="kind">Party games</p>
+<p>29 party games for a get-together: the TV shows the game and everyone plays on their own phone.</p>
+<p class="plat">Windows and Mac host · phones, TV and Quest join</p>
+<div class="links"><a class="btn" href="family-games/index.html">Learn more</a><a class="alt" href="https://i-talk-in-pictures.itch.io/family-games">itch.io page</a></div>
+</div>
+</div>
+
+<div class="p" style="--c:#ffc94a">
+<a class="pic" href="hunkle-bunkle/index.html"><img src="hunkle-bunkle/images/cover.jpg" alt="Hunkle Bunkle"></a>
+<div class="body">
+<h2><a href="hunkle-bunkle/index.html">Hunkle Bunkle</a></h2>
+<p class="kind">3D action-adventure</p>
+<p>A family game night gone strange: Uncle Doug has vanished into the board, and the heroes jump into its worlds to find him.</p>
+<p class="plat">Meta Quest 3, PC, PC VR and Mac</p>
+<div class="links"><a class="btn" href="hunkle-bunkle/index.html">Learn more</a><a class="alt" href="https://i-talk-in-pictures.itch.io/hunkle-bunkle">itch.io page</a></div>
+</div>
+</div>
+</div>
+
+<footer>Made with Claude (Anthropic).</footer>
+</main>
+</body>
+</html>
