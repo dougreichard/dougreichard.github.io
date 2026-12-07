@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started - Family Games</title>
+<meta name="description" content="Party games for the whole family: the TV shows the game and everyone plays on their own phone.">
+<meta property="og:title" content="Getting started - Family Games">
+<meta property="og:description" content="Party games for the whole family: the TV shows the game and everyone plays on their own phone.">
+<meta property="og:image" content="https://dougreichard.github.io/family-games/images/cover.jpg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="top"><a class="brand" href="index.html">Family Games</a><a href="index.html#games">The games</a><a href="install.html">Getting started</a><a href="how_ai.html">How AI was used</a></nav>
+<main>
+<section>
+<h1>Getting started</h1>
+<p>Family Games runs on one computer (Windows or a Mac with Apple silicon) on your home Wi-Fi. The TV shows that computer's screen, and everyone plays on their phones. Download it from the <a href="https://i-talk-in-pictures.itch.io/family-games">itch.io page</a> (password needed) or with the <a href="https://itch.io/app">itch app</a>.</p>
+</section>
+
+<section id="windows">
+<h2>Windows</h2>
+<ol>
+<li>Unzip the Windows download anywhere and double-click <code>FamilyGames.exe</code>.</li>
+<li>The app isn't signed, so Windows may say "Windows protected your PC": choose <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>Windows Firewall asks whether to allow it: choose <b>Allow</b> (private networks). Phones can't connect without this.</li>
+<li>Your browser opens the home page, and a Family Games icon appears by the clock (it may be under the ^ arrow).</li>
+</ol>
+<p>To stop it, right-click the icon by the clock and choose <b>Stop Family Games</b>, or press <b>Stop Family Games</b> on the home page of that computer. Double-clicking the icon opens the games again.</p>
+</section>
+
+<section id="mac">
+<h2>Mac</h2>
+<ol>
+<li>Unzip the Mac download and double-click <code>Family Games</code>. It runs in a Terminal window; keep that window open while you play.</li>
+<li>The app isn't notarized by Apple, so the first start may be blocked: right-click it and choose <b>Open</b>, or go to System Settings &gt; Privacy &amp; Security and choose <b>Open Anyway</b>.</li>
+<li>Allow incoming network connections when macOS asks, or phones can't connect.</li>
+</ol>
+<p>To stop it, close the Terminal window or press <b>Stop Family Games</b> on the home page.</p>
+</section>
+
+<section id="play">
+<h2>Starting a game night</h2>
+<ol>
+<li>On the computer, press <b>Host on this screen</b> and put that page on the TV (full screen works best).</li>
+<li>Everyone scans the QR code with their phone, types their name and picks a hero. Phones must be on the same Wi-Fi.</li>
+<li>The host picks a game from the shelves and its options, then starts it. Computer players fill empty seats.</li>
+</ol>
+<p>No TV? Choose <b>Host from my phone</b> instead, and the phones show the board too.</p>
+</section>
+
+<section id="vr">
+<h2>VR</h2>
+<p>A Quest headset can join the same game. In the headset's browser, open the phone address shown on the computer's home page but with <code>https://</code> and port <code>3443</code> (for example <code>https://192.168.1.20:3443</code>), accept the security warning once (the app makes its own certificate), and choose <b>Join in VR</b>.</p>
+</section>
+
+<section id="password">
+<h2>Family password</h2>
+<p>The first start creates <code>config.json</code> next to the app. Put a password in <code>"password"</code> and restart the app; everyone then types it once on their phone. Without one, anyone on your Wi-Fi can join. The app also keeps <code>certs/</code>, <code>data/</code> (which questions you've already seen) and <code>FamilyGames.log</code> next to itself.</p>
+</section>
+
+<footer>
+<p>A family project, made with Claude (Anthropic). Hero, kart and prop models from Synty POLYGON and Sidekick packs; 3D with three.js; runs on Bun and Socket.IO.</p>
+</footer>
+</main>
+</body>
+</html>
