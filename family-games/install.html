@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Getting started - Family Games</title>
-<meta name="description" content="Party games for the whole family: the TV shows the game and everyone plays on their own phone.">
+<meta name="description" content="How to start Family Games on a Windows PC or Mac, join from your phones, and play on the TV or in VR.">
 <meta property="og:title" content="Getting started - Family Games">
-<meta property="og:description" content="Party games for the whole family: the TV shows the game and everyone plays on their own phone.">
+<meta property="og:description" content="How to start Family Games on a Windows PC or Mac, join from your phones, and play on the TV or in VR.">
 <meta property="og:image" content="https://dougreichard.github.io/family-games/images/cover.jpg">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -15,7 +15,15 @@
 <main>
 <section>
 <h1>Getting started</h1>
-<p>Family Games runs on one computer (Windows or a Mac with Apple silicon) on your home Wi-Fi. The TV shows that computer's screen, and everyone plays on their phones. Download it from the <a href="https://i-talk-in-pictures.itch.io/family-games">itch.io page</a> (password needed) or with the <a href="https://itch.io/app">itch app</a>.</p>
+<p>Family Games runs on one computer on your home Wi-Fi. The TV shows that computer's screen, and everyone plays on their phones.</p>
+<h3>What you need</h3>
+<ul>
+<li>A Windows PC, or a Mac with Apple silicon (M1 or newer). A laptop is fine.</li>
+<li>A TV or big screen showing that computer, with an HDMI cable or screen casting. (No TV? One phone can host instead.)</li>
+<li>Phones on the same Wi-Fi as the computer. Nothing to install on them.</li>
+<li>The download password, from whoever shared Family Games with you.</li>
+</ul>
+<p>Download it from the <a href="https://i-talk-in-pictures.itch.io/family-games">itch.io page</a> (password needed) or with the <a href="https://itch.io/app">itch app</a>. It's a private family build, so expect a warning or two from Windows or macOS the first time; the steps below say what to press.</p>
 </section>
 
 <section id="windows">
@@ -24,7 +32,7 @@
 <li>Unzip the Windows download anywhere and double-click <code>FamilyGames.exe</code>.</li>
 <li>The app isn't signed, so Windows may say "Windows protected your PC": choose <b>More info</b>, then <b>Run anyway</b>.</li>
 <li>Windows Firewall asks whether to allow it: choose <b>Allow</b> (private networks). Phones can't connect without this.</li>
-<li>Your browser opens the home page, and a Family Games icon appears by the clock (it may be under the ^ arrow).</li>
+<li>Your web browser opens the Family Games home page, and a Family Games icon appears by the clock (it may be under the ^ arrow).</li>
 </ol>
 <p>To stop it, right-click the icon by the clock and choose <b>Stop Family Games</b>, or press <b>Stop Family Games</b> on the home page of that computer. Double-clicking the icon opens the games again.</p>
 </section>
@@ -32,8 +40,8 @@
 <section id="mac">
 <h2>Mac</h2>
 <ol>
-<li>Unzip the Mac download and double-click <code>Family Games</code>. It runs in a Terminal window; keep that window open while you play.</li>
-<li>The app isn't notarized by Apple, so the first start may be blocked: right-click it and choose <b>Open</b>, or go to System Settings &gt; Privacy &amp; Security and choose <b>Open Anyway</b>.</li>
+<li>Unzip the Mac download and double-click <code>Family Games</code>. It opens in a Terminal window (a plain text window); keep it open while you play, and your web browser opens the Family Games home page.</li>
+<li>Apple hasn't checked this private build, so the first start may be blocked: right-click it and choose <b>Open</b>, or go to System Settings &gt; Privacy &amp; Security and choose <b>Open Anyway</b>.</li>
 <li>Allow incoming network connections when macOS asks, or phones can't connect.</li>
 </ol>
 <p>To stop it, close the Terminal window or press <b>Stop Family Games</b> on the home page.</p>
@@ -51,16 +59,17 @@
 
 <section id="vr">
 <h2>VR</h2>
-<p>A Quest headset can join the same game. In the headset's browser, open the phone address shown on the computer's home page but with <code>https://</code> and port <code>3443</code> (for example <code>https://192.168.1.20:3443</code>), accept the security warning once (the app makes its own certificate), and choose <b>Join in VR</b>.</p>
+<p>A Quest headset can join the same game. The computer's home page shows the address phones use (something like <code>http://192.168.1.20:3000</code>). In the headset's browser, type that address but starting with <code>https://</code> and ending in <code>:3443</code> (for example <code>https://192.168.1.20:3443</code>). The browser warns that the connection isn't private, because the app made its own security certificate: choose to continue (once), then press <b>Join in VR</b>.</p>
 </section>
 
 <section id="password">
 <h2>Family password</h2>
-<p>The first start creates <code>config.json</code> next to the app. Put a password in <code>"password"</code> and restart the app; everyone then types it once on their phone. Without one, anyone on your Wi-Fi can join. The app also keeps <code>certs/</code>, <code>data/</code> (which questions you've already seen) and <code>FamilyGames.log</code> next to itself.</p>
+<p>Without a password, anyone on your Wi-Fi can join. To set one: the first start makes a file called <code>config.json</code> in the same folder as the app (where you unzipped it). Open it in Notepad (Windows) or TextEdit (Mac), put your password between the quotes after <code>"password":</code>, save, and restart the app. Phones that scan the QR code on the TV get in without typing it; anyone who types the address in instead enters the password once.</p>
+<p class="muted0">The app keeps a few other things in that folder too: <code>certs/</code> (its security certificate), <code>data/</code> (which questions you've already seen) and <code>FamilyGames.log</code> (a log, if something goes wrong).</p>
 </section>
 
 <footer>
-<p>A family project, made with Claude (Anthropic). Hero, kart and prop models from Synty POLYGON and Sidekick packs; 3D with three.js; runs on Bun and Socket.IO.</p>
+<p>A family project, made with Claude (Anthropic).</p>
 </footer>
 </main>
 </body>
