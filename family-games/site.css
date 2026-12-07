@@ -57,8 +57,8 @@ table.opts .alt { color:var(--soft); font-size:.9em; }
 .muted0 { color:var(--soft); margin-top:0; }
 .gshots { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-start; }
 .gshots a { flex:0 1 auto; }
-.gshots img { display:block; height:420px; width:auto; max-width:100%; border-radius:6px; border:1px solid var(--line); }
-.gshots a.tv { flex:1 1 100%; }
+.gshots img { display:block; height:380px; width:auto; max-width:100%; border-radius:6px; border:1px solid var(--line); }
+.gshots a.tv { flex:1 1 480px; }
 .gshots a.tv img { height:auto; width:100%; }
 @media (max-width:640px) { .gshots a { flex:1 1 45%; } .gshots img { height:auto; width:100%; } }
 nav.pn { display:flex; justify-content:space-between; gap:12px; margin:22px 4px; }
