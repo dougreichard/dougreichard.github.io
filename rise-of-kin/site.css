@@ -16,6 +16,9 @@ h2 { font-size:1.4em; }
 h3 { color:var(--head); }
 .factions { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px; }
 .f { border:1px solid var(--line); border-left:6px solid var(--c); border-radius:8px; padding:10px 14px; background:#141a23; }
+a.f { display:block; color:var(--ink); text-decoration:none; }
+a.f:hover { border-color:var(--c); }
+a.f:hover b { color:var(--link); }
 .f b { display:block; color:var(--head); }
 .f span { color:var(--soft); font-size:.9em; }
 .f p { margin:6px 0 0; font-size:.93em; }
