@@ -118,10 +118,10 @@
   <p>One click does the obvious thing (the cursor shows what will happen): attack an enemy, gather from a forest or mine, work a Farm, help build, repair your damaged building, board your Transport, or simply move.</p>
   <table>
     <tr><th>Do this</th><th>To</th></tr>
-    <tr><td><kbd>Ctrl</kbd> + order</td><td>Attack-move: fight everything on the way</td></tr>
+    <tr><td><kbd>Ctrl</kbd> + order</td><td>Attack-move: fight everything on the way (with Left-click commands: right-click)</td></tr>
     <tr><td><kbd>Shift</kbd> + order</td><td>Queue it after the current order (waypoints, several buildings)</td></tr>
     <tr><td><kbd>G</kbd></td><td>Stop</td></tr>
-    <tr><td>Hold the order button and drag sideways</td><td>Formation: sets the front line. While holding, left-click switches Line / Block / Column and the wheel makes it wider or deeper.</td></tr>
+    <tr><td>Hold the right button and drag sideways</td><td>Formation: sets the front line. While holding, left-click switches Line / Block / Column and the wheel makes it wider or deeper.</td></tr>
     <tr><td>Select a building, then right-click</td><td>Rally point. Click a Farm, forest or mine to send new workers straight to work; click the building itself to clear it.</td></tr>
   </table>
   <h3>Building and the command grid</h3>
@@ -161,12 +161,12 @@
     <tr><td>Wood</td><td>Forests. Build a Lumber camp close by (8 can cut per camp)</td></tr>
     <tr><td>Metal, Gold</td><td>Mountains (4–8 workers each, by size). Build a Mine camp. Gold also comes from taxes, trade and the Market</td></tr>
     <tr><td>Power</td><td>From the Dominion epoch: a Power Plant next to a Power site (needs the Engineering tech). Pays for Signature units and the last wonders</td></tr>
-    <tr><td>Faction resource</td><td>Each family has its own (see <a href="#factions">factions</a>). Spent on hero abilities, faction techs and Signature units</td></tr>
+    <tr><td>Faction resource</td><td>Each family has its own (see <a href="#factions">factions</a>). Spent on hero abilities, faction techs and Signature units. Most of it comes from your Unique building (Rise), so build that early</td></tr>
   </table>
   <ul>
     <li><b>Nothing runs out.</b> Forests, mountains and fields never empty.</li>
     <li><b>Gathering cap:</b> you can gather at most 500 of each resource per minute in Founding, 800 in Rise, 1,100 in Dominion and 1,400 in Apex. Each extra City center adds 50%, and each Commerce tech adds 25%. Watch the numbers turn amber and red.</li>
-    <li><b>Outside your borders</b> workers gather at 75%.</li>
+    <li><b>Outside your borders</b> workers gather at 75%, and on land that is nobody's they slowly lose health unless a City center, Fort, Supply wagon or Beachhead is near.</li>
     <li><b>Population:</b> each House and City center gives 10 room. The limit starts at 100 and each of the four Military techs adds 25 (up to 200). Most units take 1; Fighters and Transports 2; Siege, Bombers and Warships 3; Signature units 4; your hero takes none.</li>
     <li><b>Cities:</b> you can have 2, 3, 4 and 5 City centers in the four epochs. New ones go inside your borders and cost 400 Wood + 200 Gold.</li>
     <li><b>Taxes:</b> each City center pays 6 Gold every 20 seconds (more with Civic techs).</li>
@@ -201,7 +201,7 @@
     <tr><td>Anti-air (Rise)</td><td>50 Wood, 50 Metal</td><td>Fighters, Bombers</td><td>Light, Heavy</td></tr>
     <tr><td>Fighter (Rise)</td><td>100 Wood, 60 Gold</td><td>Bombers, Fighters</td><td>Anti-air</td></tr>
     <tr><td>Bomber (Dominion)</td><td>120 Wood, 80 Gold</td><td>Land units, buildings</td><td>Fighters, Anti-air</td></tr>
-    <tr><td>Warship</td><td>150 Wood, 50 Gold</td><td>Ships, the coast</td><td>Bombers</td></tr>
+    <tr><td>Warship</td><td>150 Wood, 50 Gold</td><td>Transports (they can't shoot back), Causeways</td><td>Bombers</td></tr>
     <tr><td>Transport</td><td>120 Wood</td><td colspan="2">Carries 10 population of land units across water, then 15, 20 and 25 in Epochs II, III and IV. It also gets tougher each epoch</td></tr>
     <tr><td>Signature (Dominion)</td><td>Metal, Gold, Power and faction resource</td><td colspan="2">Your family's giant: one-of-a-kind and very strong (2 at most)</td></tr>
   </table>
@@ -276,7 +276,7 @@
 
 <section id="diplomacy">
   <h2>Diplomacy</h2>
-  <p>Press <kbd>F3</kbd>. Each player is an Enemy, Neutral or Ally. You can declare war alone, but an alliance needs both sides. You can also offer a ceasefire, share vision and send tribute (100 Food, Wood or Gold; a 10% fee). Teams set in the lobby start allied.</p>
+  <p>Press <kbd>F3</kbd>. Each player is an Enemy, Neutral or Ally. You can declare war alone, but an alliance needs both sides. You can also offer a ceasefire and send tribute (100 Food, Wood or Gold; a 10% fee). Allies see what each other sees. Teams set in the lobby start allied.</p>
 </section>
 
 <section id="map">
@@ -303,7 +303,7 @@
       <p><b>Signature:</b> Titan Mech. <b>Wonder:</b> The Mainframe (reveals the map, doubles Data).</p></div></div>
     <div class="faction"><div class="bar" style="background:#E07020">Radiant Order<small>Cathedrals, organs and bells · resource: Faith</small></div><div class="body">
       <p><b>Special:</b> heals and converts. The Shrine earns Faith and heals units around it.</p>
-      <p><b>Hero:</b> Organ Stops (switch healing or armor) · Mass Heal · Conversion (steal an enemy unit) · <b>Great Bell</b>: allies can't be hurt for 5 s.</p>
+      <p><b>Hero:</b> Organ Stops (switch healing or armor) · Mass Heal · Conversion (steal an enemy unit) · <b>Great Bell</b>: your units nearby can't be hurt for 5 s.</p>
       <p><b>Signature:</b> Archangel (flies, heals). <b>Wonder:</b> Grand Cathedral (heals units in its land).</p></div></div>
     <div class="faction"><div class="bar" style="background:#A58BD6">Ashen Host<small>Underworld and apocalypse · resource: Souls</small></div><div class="body">
       <p><b>Special:</b> Souls from the Soul Well and from every death inside its land. Its alliances last only 6 minutes, but it can force truces.</p>
@@ -318,15 +318,15 @@
       <p><b>Hero:</b> Party Leader (+8% to nearby units) · Fireball · Rally the Party (armor) · <b>Call the Dragon</b>: a fiery line of damage.</p>
       <p><b>Signature:</b> Ancient Dragon. <b>Wonder:</b> Dragon's Hoard (more Loot).</p></div></div>
     <div class="faction"><div class="bar" style="background:#2F6FD0">World Tour<small>Traveling band and the sea · resource: Fans</small></div><div class="body">
-      <p><b>Special:</b> the strongest Warships and faster fishing. Fans can be sold for other resources.</p>
+      <p><b>Special:</b> the strongest Warships and faster fishing. Fans can be sold for other resources at a Tour Stop.</p>
       <p><b>Hero:</b> Music Aura (switch attack or speed; helps allies too) · Power Chord · Crowd Surf (jump to a Tour Stop) · <b>Encore Concert</b>: the song reaches the whole map for 20 s.</p>
       <p><b>Signature:</b> Headliner Stage. <b>Wonder:</b> World Tour Arena.</p></div></div>
     <div class="faction"><div class="bar" style="background:#B8BEC6;color:#1d2430">Bies Holdings<small>Money, trade and mercenaries · resource: Capital</small></div><div class="body">
-      <p><b>Special:</b> Capital is interest on banked Gold. The Bank hires soldiers instantly, and Capital buys land. No fee on tribute.</p>
+      <p><b>Special:</b> once the Bank stands (Rise), it pays Capital as interest on the Gold you have saved. It hires soldiers instantly, and Capital buys land. No fee on tribute.</p>
       <p><b>Hero:</b> Insurance (refund when units fall) · Bribe (buy an enemy unit) · Buy Out (claim land) · <b>Hostile Takeover</b>: take an enemy building (not a City center or wonder).</p>
       <p><b>Signature:</b> Private Army (a squad of 5). <b>Wonder:</b> Stock Exchange.</p></div></div>
     <div class="faction"><div class="bar" style="background:#C62828">Volatile Lab<small>Alchemy and mad science · resource: Reagents</small></div><div class="body">
-      <p><b>Special:</b> starts with 2 extra workers. Reagents only come from the Transmuter (100 of a resource → 50 Reagents, or 60 of another resource).</p>
+      <p><b>Special:</b> starts with 2 extra workers, but only 100 Food. Reagents only come from the Transmuter (100 of a resource → 50 Reagents, or 60 Gold).</p>
       <p><b>Hero:</b> Volatile (random boosts nearby) · Potion Toss · Mutate · <b>Transmutation Storm</b>: nearby enemies become chickens for 8 s.</p>
       <p><b>Signature:</b> Abomination. <b>Wonder:</b> Philosopher's Stone (transmuting loses nothing).</p></div></div>
   </div>
@@ -361,7 +361,7 @@
     <li><b>A:</b> give an order, or cancel. <b>Hold X:</b> like Shift (add, queue, keep placing).</li>
     <li><b>Grip the map</b> with one hand to move it; with two hands to zoom and turn. Sticks also pan, zoom and turn.</li>
     <li>Grip the table's corner knobs to move or resize it. Hold the Meta button to recenter.</li>
-    <li>The <b>wrist card</b> has resources, idle and army buttons, groups 1–5, Stop and the command grid. Its <b>Menu</b> has pause, saves, music, diplomacy and settings (hand, turning, passthrough, reset table).</li>
+    <li>The <b>card</b> stands in front of you (the left trigger moves it to your wrist and back). It has resources, idle and army buttons, groups 1–5, Stop and the command grid. Its <b>Menu</b> has pause, saves, music, diplomacy and settings (hand, turning, passthrough, reset table).</li>
   </ul>
 </section>
 
