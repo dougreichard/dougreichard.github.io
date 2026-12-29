@@ -22,9 +22,9 @@
 <ol>
 <li>Turn on <b>developer mode</b> for the headset: in the Meta Horizon app on your phone, go to Devices &gt; your headset &gt; Headset settings &gt; Developer mode. (Meta asks you to register as a developer the first time; it's free.)</li>
 <li>Install <a href="https://sidequestvr.com/setup-howto">SideQuest</a> on your computer and connect the headset with a USB-C cable. In the headset, allow USB debugging when asked.</li>
-<li>Unzip the Quest download. It holds <code>HunkleBunkle-arm64.apk</code> and <code>main.1.com.hunklebunkle.game.obb</code>.</li>
+<li>Unzip the Quest download. It holds <code>HunkleBunkle-arm64.apk</code> and a file whose name starts with <code>main.</code> and ends with <code>.obb</code> (the number in it changes with each version).</li>
 <li>In SideQuest, drag the <b>.apk</b> onto the window (or use "Install APK file from folder") and wait for it to finish.</li>
-<li>Copy the <b>.obb</b> into the headset folder <code>Android/obb/com.hunklebunkle.game/</code> (SideQuest's file manager, or Windows Explorer with the headset plugged in; make the folder if it isn't there). The game won't start without it.</li>
+<li>Copy the <b>.obb</b> into the headset folder <code>Android/obb/com.hunklebunkle.game/</code> (SideQuest's file manager, or Windows Explorer with the headset plugged in; make the folder if it isn't there). If an older <code>main.</code> file is there, delete it: it's 1.5 GB the game no longer uses. The game won't start without the new one.</li>
 <li>In the headset, open the app library, choose <b>Unknown sources</b>, and start Hunkle Bunkle.</li>
 </ol>
 <p>If fast motion looks smeared in the headset, check that <b>SpaceWarp</b> is off in Pause &gt; Options (versions from December 26 on start with it off). If big open areas stutter, try turning it on.</p>
